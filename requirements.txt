@@ -1,0 +1,36 @@
+
+# New Dependencies for Enhanced Features
+django-filter==23.3
+djangorestframework-gis==0.18
+channels==4.0.0
+channels-redis==4.1.0
+stripe==7.0.0
+celery==5.3.0
+redis==5.0.0
+Pillow==10.0.0
+reportlab==4.0.4
+python-dateutil==2.8.2
+geopy==2.3.0
+django-crispy-forms==2.0
+django-allauth==0.57.0
+django-debug-toolbar==4.0.0
+django-extensions==3.2.3
+psycopg2-binary==2.9.7  # If using PostgreSQL
+
+# New Dependencies for Enhanced Features
+django-filter==23.3
+djangorestframework-gis==0.18
+channels==4.0.0
+channels-redis==4.1.0
+stripe==7.0.0
+celery==5.3.0
+redis==5.0.0
+Pillow==10.0.0
+reportlab==4.0.4
+python-dateutil==2.8.2
+geopy==2.3.0
+django-crispy-forms==2.0
+django-allauth==0.57.0
+django-debug-toolbar==4.0.0
+django-extensions==3.2.3
+psycopg2-binary==2.9.7  # If using PostgreSQL
